@@ -1,0 +1,17 @@
+{
+  "name": "CycleOS",
+  "short_name": "CycleOS",
+  "description": "Training, nutrition, journal, and habit tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf4ea",
+  "theme_color": "#c96f4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
